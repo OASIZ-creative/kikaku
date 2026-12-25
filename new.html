@@ -7,7 +7,7 @@
 <meta property="og:description" content="1月から、企画募集のルールが変わります。いい企画を出すほどランクが上がって、1本の報酬も上がります。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://oasiz-creative.github.io/kikaku/new.html">
-<meta property="og:image" content="https://oasiz-creative.github.io/kikaku/new-og.png">
+<meta property="og:image" content="https://oasiz-creative.github.io/kikaku/new-og2.png">
 <link rel="icon" href="p-icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="p-180.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap">
@@ -183,15 +183,78 @@ em{font-style:normal;font-size:.72em;letter-spacing:0;margin:0 .04em}.max em{fon
 .mvb button{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:grid;place-items:end center;padding-bottom:15%}
 .mvb button span{display:flex;align-items:center;gap:10px;background:#fff;color:#0a0b0a;border-radius:99px;padding:14px 26px;font:700 16px/1 "Noto Sans JP",sans-serif}.mvb button:focus-visible{outline:4px solid #fff;outline-offset:-8px;border-radius:20px}
 .mvb svg{width:16px;height:16px;fill:currentColor}.mvb button[hidden]{display:none}
+/* ===== OASIZの色（動画と同じ） ===== */
+:root,:root[data-theme]{--n:#00ff50;--dk:#050a06;--y:#00ff50;--k:#0a0b0a;--r:#008a35;--pk:#008a35;--gr:#008a35;--bl:#008a35;--g:#5a605c;--l:#dfe3df}
+body{background:#f7f8f6}.silk{background:var(--dk) url(silk.jpg) center/cover}
+.mv{background:var(--dk)}.top{background:var(--dk);color:#fff}
+.top .bgc{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1s}.top .bgc.on{opacity:1}
+.top::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--dk),#050a0600 22%,#050a0600 60%,#050a06b3)}
+.top::before{z-index:1;background:repeating-conic-gradient(#00ff501f 0 7.5deg,transparent 7.5deg 15deg);-webkit-mask:radial-gradient(#000,#0000 34%);mask:radial-gradient(#000,#0000 34%)}
+.conf{z-index:1}.top .band,.stair{z-index:2}
+h1 b{color:#fff;text-shadow:0 0 60px #00ff5059}.lead{color:#e6f2e9}.stair p{color:#fff}.steps u{color:#fff}
+.steps{gap:clamp(3px,.5vw,8px);padding-inline:clamp(3px,.5vw,8px)}
+.steps i:nth-child(n){color:#0a0b0a;border-radius:clamp(10px,1.4vw,20px) clamp(10px,1.4vw,20px) 0 0;box-shadow:inset 0 0 0 1px #ffffff59,inset 0 2px 2px #ffffffa6}
+.steps i:nth-child(1){background:linear-gradient(160deg,#2fe070,#00a03c 60%,#006a28)}.steps i:nth-child(2){background:linear-gradient(160deg,#f3b88c,#c8794a 55%,#8e4a25)}.steps i:nth-child(3){background:linear-gradient(160deg,#fff,#c3cbd2 50%,#8c959d)}.steps i:nth-child(4){background:linear-gradient(160deg,#ffeaa0,#f0b52c 55%,#a87409)}.steps i:nth-child(5){background:linear-gradient(160deg,#f2fffd,#a5dcd5 50%,#5fa39c)}.steps i:nth-child(6){background:linear-gradient(160deg,#d9f0ff,#6fb0ff 50%,#2c64d8)}.steps i:nth-child(7){background:linear-gradient(160deg,#fffaf0,#f1d5a4 45%,#b88a4c);box-shadow:inset 0 0 0 1px #fff,inset 0 2px 2px #fff,0 0 60px #ffdfa880}
+.rise path{fill:var(--n)}.rise{filter:drop-shadow(0 0 14px #00ff5099)}
+.rk b{border-radius:10px}.rk div:nth-child(n) b,.rk div:nth-child(n) svg,#earn tr:nth-child(n) td:first-child svg{color:#0a0b0a}
+.rk div:nth-child(1) b,.rk div:nth-child(1) svg,#earn tr:nth-child(1) td:first-child svg{background:linear-gradient(120deg,#00a03c,#2fe070)}.rk div:nth-child(2) b,.rk div:nth-child(2) svg,#earn tr:nth-child(2) td:first-child svg{background:linear-gradient(120deg,#c8794a,#f3b88c)}.rk div:nth-child(3) b,.rk div:nth-child(3) svg,#earn tr:nth-child(3) td:first-child svg{background:linear-gradient(120deg,#aab3bb,#eef1f3)}.rk div:nth-child(4) b,.rk div:nth-child(4) svg,#earn tr:nth-child(4) td:first-child svg{background:linear-gradient(120deg,#e2a41d,#ffe48a)}.rk div:nth-child(5) b,.rk div:nth-child(5) svg,#earn tr:nth-child(5) td:first-child svg{background:linear-gradient(120deg,#82c4bc,#dcf7f3)}.rk div:nth-child(6) b,.rk div:nth-child(6) svg,#earn tr:nth-child(6) td:first-child svg{background:linear-gradient(120deg,#5a9cf5,#cfe6ff)}
+.rk div:nth-child(7) b{background:linear-gradient(120deg,#0a0b0a 35%,#6d5330 75%,#f1d5a4);color:#fff;text-shadow:0 0 6px #000}.rk div:nth-child(7) svg,#earn tr:nth-child(7) td:first-child svg{background:#0a0b0a;color:#f1d5a4}
+.ch li:nth-child(n){background:#fff;border-radius:24px;box-shadow:0 14px 40px #0b3a1c14}.ch .no.no,.nh .no.no,#only .no.no,#line .no.no{background:var(--k);color:var(--n)}#fb .no.no{background:var(--n);color:var(--k)}
+.cut b::after{background:#00c541}.how{background:#fff;border-top:0}
+.cyc .nd{stroke:none}.cyc g:nth-of-type(3) .nd{fill:#0a0b0a!important}.cyc g:nth-of-type(3) text{fill:#fff}.cyc g:nth-of-type(4) .nd{fill:#b9f7cd!important}.cyc g:nth-of-type(5) .nd{fill:#00ff50!important}.dot circle{fill:#00c541}
+.pt div:nth-child(2) b{color:#8a908c}
+.earn{background:var(--n);--l:#00000026;--g:#0c3d1c}
+.sec,.sec.gy{background:#f7f8f6;--l:#d5dad5;--g:#5a605c}.sec.gy{background:#dcf9e5;--l:#a9dcb9;--g:#3f5a49}
+.fb{background:var(--dk) url(silk.jpg) center/cover}.bub{border-radius:4px 24px 24px 24px}
+.award{background:#ffffff1f;color:#fff;border-radius:28px;border:1px solid #ffffff4d;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}.award strong{color:var(--n)}
+.do{background:var(--n)}.do .two>div:nth-child(n){border-top:0;border-radius:24px}
+main{background:#f7f8f6;--l:#cfd5cf}.miss i{border-radius:8px}.miss .x{background:var(--k);border-color:var(--k)}
+.goal{background:var(--dk) url(silk.jpg) center 30%/cover}.goal::before{background:radial-gradient(60% 70% at 50% 45%,#050a06b8,#050a0626)}
+.end{background:var(--dk) url(silk.jpg) center/cover;color:#fff;position:relative;overflow:hidden}.end .in{position:relative}.days{border-color:#ffffff73}.days li{border-color:#ffffff33}.days b{color:var(--n)}
+.btn{background:var(--n);color:#0a0b0a;box-shadow:0 6px 0 #008a35,0 14px 50px #00ff5059}.btn:focus-visible{outline-color:#fff}
+@media(prefers-reduced-motion:reduce){.top .bgc{display:none}.top{background:var(--dk) url(silk.jpg) center/cover}}
+/* 読みやすさの調整 */
+.steps i:nth-child(1){background:linear-gradient(165deg,#7dffa8,#1fe066 45%,#009a3a)}
+.rk div:nth-child(7) b{background:linear-gradient(120deg,#0a0b0a 30%,#5e4626);box-shadow:inset 0 0 0 1.5px #f1d5a4;color:#ffeccb;text-shadow:none}
+.earn{background:linear-gradient(170deg,#00ff50,#9dffbf 55%,#d3ffe0)}.do{background:linear-gradient(175deg,#00ff50 30%,#8dffb3)}
+.top::before{background:repeating-conic-gradient(#00ff5038 0 7.5deg,transparent 7.5deg 15deg)}
+/* 見出しと文章の差をはっきりさせる */
+:root,:root[data-theme]{--t:#3d443f}
+p,li,.ld,.sub{word-break:auto-phrase}
+.ld,.sub,.hi{font-size:clamp(17px,1.5vw,19px);line-height:1.8;color:var(--t);max-width:42em;margin-top:20px}.hi{margin-top:0}.earn .sub{margin-top:20px}
+.earn .sub,.do .ld{color:#0b2513;font-weight:700}
+.flow{gap:0}.flow>div{padding:22px 0}.flow>div+div{border-top:1px solid var(--l)}.flow h3{font-size:clamp(22px,2vw,26px)}.flow p{color:var(--t);margin-top:8px}
+.cap{font-size:clamp(22px,2vw,26px);font-weight:900;line-height:1.35;margin-bottom:20px}.cap small{font-size:15px;margin-top:6px}
+.pt h3{font-size:clamp(20px,1.8vw,23px)}.pt p{color:var(--t)}.all{color:var(--t)}
+.ptc{margin-bottom:0}.ptc+.wait .pt,.ptc+.pt{margin-top:20px}
+.do .two>div:nth-child(n){padding:clamp(26px,3vw,40px) clamp(22px,3vw,36px)}
+.do h3{font-size:clamp(25px,2.6vw,32px);padding-bottom:16px;border-bottom:3px solid var(--n)}
+.do .why{margin-top:18px;color:var(--t)}.do .why strong{color:var(--k);font-weight:900}
+.do ol{list-style:none;counter-reset:s;margin-top:22px;padding:6px 20px;background:#e9fbef;border-radius:16px}
+.do ol li{counter-increment:s;position:relative;margin:0;padding:14px 0 14px 42px;font-weight:700;line-height:1.6}.do ol li+li{border-top:1px solid #bfe9cd}
+.do ol li::before{content:counter(s);position:absolute;left:0;top:13px;width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--n);font-weight:900;font-size:15px;line-height:28px;text-align:center}
+.do .note{margin-top:18px;line-height:1.7;color:#5a605c}
+.row p{color:var(--t)}.row strong{color:var(--k);font-weight:900}.lab{font-size:18px;font-weight:900;color:var(--k);margin-top:32px}
+.big{font-weight:400;font-size:clamp(18px,1.8vw,22px);line-height:1.8;color:#e2ece5}.bub small{display:block;font-weight:700;color:#008a35;margin-bottom:6px}
+.award p{color:#dbe6de;line-height:1.75}.award strong{font-size:1.05em}
+.cmp thead th{font-size:15px;color:#5a605c}.cmp tbody th{font-weight:700}.cmp .on{color:#007a2e}
+.days b{font-size:18px}.days li{align-items:baseline}
+.ch h3{font-size:clamp(22px,2.4vw,29px)}.pic small{color:#5a605c}
+@media(min-width:761px){.miss{margin-top:12px}}
+/* 行の折り返しと間 */
+p,li{word-break:normal}@media(min-width:761px){.ld,.sub,.do li{word-break:auto-phrase}}
+.ptc+div .pt{margin-top:20px}.pt h3+p{margin-top:4px}.award h3+p{margin-top:12px}
+.cap small{word-break:auto-phrase;text-wrap:balance}
+.miss i{background:#e9fbef;border-color:#a9dcb9}.miss .x{background:linear-gradient(160deg,#00ff50,#00c541);border-color:#00b53c}
 </style></head><body>
 <section class="mv" aria-label="動画"><div class="in"><h2>1月からの変更点を、<span>動画で見る</span></h2>
 <div class="mvb"><video id="mv" src="new-video.mp4" poster="new-video.jpg" preload="none" playsinline controlslist="nodownload" aria-label="1月からの企画募集の変更点を説明する動画。同じ内容をこの下にも書いています"></video><button type="button" id="mvp" aria-label="動画を再生する"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1l12 7-12 7z"/></svg>再生する</span></button></div>
 <p>1分58秒・音が出ます（字幕つき）</p></div></section>
 <script>(function(){var v=document.getElementById('mv'),b=document.getElementById('mvp');b.onclick=function(){b.hidden=true;v.controls=true;v.play();v.focus()};v.onended=function(){v.controls=false;b.hidden=false;v.load()}})()</script>
-<header class="top"><div class="conf" id="conf" aria-hidden="true"></div><div class="band"><div class="in">
+<header class="top silk"><canvas class="bgc" id="bgc" aria-hidden="true"></canvas><div class="conf" id="conf" aria-hidden="true"></div><div class="band"><div class="in">
 <h1><b>新制度開始！</b></h1>
 <p class="lead">1月から、企画募集のルールが変わります。<br>いい企画を出すほどランクが上がって、<span class="nw">1本の報酬も上がります。</span></p></div></div>
-<div class="stair"><p>ランクごとの<br>企画1本の報酬</p><div class="steps" id="steps" role="img" aria-label="企画1本の報酬が500円から1,000円まで、7段階で上がっていく階段"></div><svg class="rise" id="rise" aria-hidden="true"><path fill="#d92b45"/></svg></div></header>
+<div class="stair"><p>ランクごとの<br>企画1本の報酬</p><div class="steps" id="steps" role="img" aria-label="企画1本の報酬が500円から1,000円まで、7段階で上がっていく階段"></div><svg class="rise" id="rise" aria-hidden="true"><path/></svg></div></header>
 <section class="band chg"><div class="in"><p class="hi">いつも企画を出していただいてありがとうございます。1月から募集のやり方を変えるので、先にお知らせします。</p><h2 id="change">1月からの変更点</h2>
 <ol class="ch"><li><h3><i class="no">1</i>1本の報酬が上がる</h3><div class="pic"><span class="old cut"><small>今</small><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="M24 20l8 12 8-12M32 32v14M25 34h14M25 40h14"/></svg><b>500円/本</b></span><svg class="ar" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16h22M17 6l10 10-10 10"/></svg><span><small>1月から</small><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 56h52M8 56V44h12V34h12V24h12V14h12v42M20 56V44M32 56V34M44 56V24"/></svg><b class="yb">500〜1,000円/本</b></span></div></li><li><h3><i class="no">2</i>募集は案件だけに</h3><div class="pic"><span class="old cut"><small>今</small><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 16h24v32H10zM30 16h24v32H34M16 26h12M16 34h12M40 26h8M40 34h8"/></svg><b>トレンドと案件</b></span><svg class="ar" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16h22M17 6l10 10-10 10"/></svg><span><small>1月から</small><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 8h20l10 10v38H18zM38 8v10h10M25 28h16M25 36h16M25 44h10"/></svg><b>案件だけ</b></span></div></li><li><h3><i class="no">3</i><span><span class="nw">連絡は公式LINEで</span><span class="nw">週2回に</span></span></h3><div class="pic"><span class="old cut"><small>今</small><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 16h48v34H8zM8 18l24 18 24-18"/></svg><b>メール</b></span><svg class="ar" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16h22M17 6l10 10-10 10"/></svg><span><small>1月から</small><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10c14 0 25 8 25 19S46 48 32 48c-2 0-4 0-6-.5L15 56l1.500-11C10.500 41.500 7 36 7 29c0-11 11-19 25-19z"/><path d="M20 29h.1M32 29h.1M44 29h.1" stroke-width="6"/></svg><b>公式LINE</b></span></div></li><li><h3><i class="no">4</i>フィードバックが届く</h3><div class="pic"><span class="old"><small>みなさん</small><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 8h20l10 10v38H18zM38 8v10h10M25 28h16M25 36h16M25 44h10"/></svg><b>企画</b></span><svg class="ar" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16h22M17 6l10 10-10 10"/></svg><span><small>ディレクター</small><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 10h48v34H32L20 56V44H8z"/><path d="M18 22h28M18 32h18"/></svg><b>コメント</b></span></div></li></ol>
 <p class="till">12月中はこれまでと同じです。</p></div></section>
@@ -222,22 +285,22 @@ em{font-style:normal;font-size:.72em;letter-spacing:0;margin:0 .04em}.max em{fon
 <table class="cmp"><thead><tr><th></th><th>今</th><th>1月から</th></tr></thead><tbody><tr><th>トレンドの企画</th><td>募集中</td><td class="off">なし</td></tr><tr><th>案件の企画</th><td>募集中</td><td class="on">募集中</td></tr></tbody></table></div></section>
 
 <section class="band sec gy"><div class="in"><h2 id="line" class="nh"><i class="no">3</i>連絡は公式LINEで、週2回の定期に</h2>
-<p class="ld">今メールで送っている依頼を、公式LINEに移します。送る曜日と時間も決めて、週2回の定期にします。</p>
+<p class="ld">今メールで送っている依頼を、公式LINEに移します。送る曜日と時間も決めて、<span class="nw">週2回の</span>定期にします。</p>
 <table class="cmp"><thead><tr><th></th><th>依頼が届く</th><th>締切</th></tr></thead><tbody><tr><th>1回目</th><td>月曜 10時ごろ</td><td class="on">水曜 23:59</td></tr><tr><th>2回目</th><td>木曜 10時ごろ</td><td class="on">日曜 23:59</td></tr></tbody></table></div></section>
 
 <section class="band fb"><div class="in"><h2 id="fb" class="nh"><i class="no">4</i>ディレクターからフィードバックが届く</h2>
 <div class="fbx"><p class="big">出した企画を案件のディレクターが見て、良かったところや、今後こうしていただくと採用しやすいというポイントを公式LINEで返答します。</p>
 <div class="bub"><small>届くイメージ</small><p>リファレンスの分析がよかったです！ 次は、商品を出すタイミングまで書いてもらえると、もっとイメージしやすいです。</p></div></div>
-<div class="award"><svg viewBox="0 0 100 110" aria-hidden="true"><path fill="#a81a32" d="M34 58 24 104l13-7 9 11 8-42zM66 58l10 46-13-7-9 11-8-42z"/><g fill="#d92b45"><circle cx="50.0" cy="15.0" r="9.5"/><circle cx="63.5" cy="18.6" r="9.5"/><circle cx="73.4" cy="28.5" r="9.5"/><circle cx="77.0" cy="42.0" r="9.5"/><circle cx="73.4" cy="55.5" r="9.5"/><circle cx="63.5" cy="65.4" r="9.5"/><circle cx="50.0" cy="69.0" r="9.5"/><circle cx="36.5" cy="65.4" r="9.5"/><circle cx="26.6" cy="55.5" r="9.5"/><circle cx="23.0" cy="42.0" r="9.5"/><circle cx="26.6" cy="28.5" r="9.5"/><circle cx="36.5" cy="18.6" r="9.5"/><circle cx="50" cy="42" r="28"/></g><circle cx="50" cy="42" r="22" fill="#fff"/><path fill="#d92b45" d="M50.0 29.0L53.7 37.9L63.3 38.7L56.0 44.9L58.2 54.3L50.0 49.3L41.8 54.3L44.0 44.9L36.7 38.7L46.3 37.9z"/></svg>
+<div class="award"><svg viewBox="0 0 100 110" aria-hidden="true"><path fill="#00a83a" d="M34 58 24 104l13-7 9 11 8-42zM66 58l10 46-13-7-9 11-8-42z"/><g fill="#00ff50"><circle cx="50.0" cy="15.0" r="9.5"/><circle cx="63.5" cy="18.6" r="9.5"/><circle cx="73.4" cy="28.5" r="9.5"/><circle cx="77.0" cy="42.0" r="9.5"/><circle cx="73.4" cy="55.5" r="9.5"/><circle cx="63.5" cy="65.4" r="9.5"/><circle cx="50.0" cy="69.0" r="9.5"/><circle cx="36.5" cy="65.4" r="9.5"/><circle cx="26.6" cy="55.5" r="9.5"/><circle cx="23.0" cy="42.0" r="9.5"/><circle cx="26.6" cy="28.5" r="9.5"/><circle cx="36.5" cy="18.6" r="9.5"/><circle cx="50" cy="42" r="28"/></g><circle cx="50" cy="42" r="22" fill="#fff"/><path fill="#0a0b0a" d="M50.0 29.0L53.7 37.9L63.3 38.7L56.0 44.9L58.2 54.3L50.0 49.3L41.8 54.3L44.0 44.9L36.7 38.7L46.3 37.9z"/></svg>
 <div><h3>GOOD企画を表彰</h3><p>どのような企画が選ばれているのかを可視化するため、GOOD企画に選ばれた企画は<strong>表彰</strong>として皆さんに共有します。</p></div></div></div></section>
 
-<section class="band do" id="todo"><div class="in"><h2>12/30（水）までにやってほしいこと</h2><p class="ld">1月からは、依頼もフィードバックも公式LINEに届きます。始まる前に、この2つをお願いします。</p><div class="two">
+<section class="band do" id="todo"><div class="in"><h2>12/30（水）までにやってほしいこと</h2><p class="ld">1月からは、依頼もフィードバックも公式LINEに届きます。始まる前に、<span class="nw">この2つを</span>お願いします。</p><div class="two">
 <div><h3>ニックネームを入れる</h3>
 <p class="why">1月から、選ばれた企画を、名前と一緒にみなさんに共有します。本名を公開することに不安を覚える方もいらっしゃるかと思いますので、ニックネームで運用します（本名OKの方は、本名でも構いません）。</p>
 <ol><li>スマホで、メールでお送りしたリンクを開く</li><li>好きなニックネームを入れて「保存してLINEとつなぐ」を押す</li></ol>
 <p class="note">共有するのは、選ばれた企画だけです。ニックネームはあとで変えられます。もう入れてある方は、「LINEとつなぐ」だけが出るので、それを押してください。</p></div>
 <div><h3>公式LINEに登録する</h3>
-<p class="why">依頼もフィードバックもここに届きます。質問もそのままLINEで送ってもらえれば返します。<strong>今のLINEグループとは別なので</strong>、グループに入っている人も登録をお願いします。</p>
+<p class="why">依頼もフィードバックもここに届きます。質問もそのままLINEで送ってもらえれば返します。<strong><span class="nw">今のLINEグループとは</span>別なので</strong>、グループに入っている人も登録をお願いします。</p>
 <ol><li>そのまま続けて、「LINEを開いて番号を送る」を押し、友だちに追加する</li><li>6桁の番号を送る（入力欄が空のときは、長押しして「ペースト」を押すと入ります）</li></ol>
 <p class="note">友だち追加をして、「登録できました」と返ってきたら終わりです。最初の依頼は、1/4（月）にLINEで届きます。</p></div>
 </div></div></section>
@@ -262,7 +325,7 @@ const R=[['ルーキー',0,500,'#a3a39d'],['ブロンズ',3,550,'#d0945f'],['シ
 document.getElementById('rk').innerHTML=R.map((r,i)=>`<div><span>${ic(i)}${r[0]}</span><b style="width:${r[2]/10}%">${r[2].toLocaleString()}円</b><small>${r[1]}pt〜</small></div>`).join('');
 const y=n=>n.toLocaleString()+'円';
 document.getElementById('earn').innerHTML=R.map((r,i)=>`<tr><td><span>${ic(i)}${r[0]}</span></td><td>${y(r[2])}</td><td>${y(r[2]*40)}</td><td>${y(r[2]*160)}</td></tr>`).join('');
-const K=['#fff','#d92b45','#1f55e0','#3dbb6e','#ff7fb0'];let q=7;const rnd=()=>(q=q*16807%2147483647)/2147483647;
+const K=['#fff','#00ff50','#f1d5a4','#7dffa8','#00c541'];let q=7;const rnd=()=>(q=q*16807%2147483647)/2147483647;
 document.getElementById('conf').innerHTML=Array.from({length:innerWidth<760?30:48},(_,i)=>`<i style="left:${i%2?82+rnd()*17:rnd()*80}%;width:${6+rnd()*7}px;height:${10+rnd()*9}px;background:${K[i%5]};--d:${i%2?100:32}cqh;--p:${i%2?19+rnd()*26:rnd()*6}cqh;--w2:${rnd()*36-18}px;--t:${i%2?6+rnd()*4:3.5+rnd()*3}s;animation-delay:-${rnd()*10}s"></i>`).join('');
 document.getElementById('steps').innerHTML=R.map((r,i)=>`<i style="height:${32+i*11.2}%;animation-delay:${i*.07}s">${i==0?"<u>今</u>":i==6?"<u>最大</u>":""}${r[2].toLocaleString()}円<s>${ic(i)}${r[0]}</s></i>`).join('')
 // 「今」から「最大」へ上がる矢印
@@ -282,4 +345,20 @@ if('IntersectionObserver' in window){
   seen([...document.querySelectorAll('.wait')],e=>e.classList.remove('wait'),{rootMargin:'0px 0px -15% 0px'});
  }
 }
-}</script></body></html>
+}</script><script>/* 動画と同じ、光る布の背景。見えている間だけ、軽い大きさで動かす */
+(function(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=document.getElementById('bgc'),g=c.getContext('webgl',{antialias:false,powerPreference:'low-power'});if(!g)return;
+var FS=`precision highp float;uniform float t,z;uniform vec2 o;uniform vec3 M,S;uniform float I,K;uniform vec2 R;
+float h(float n){return fract(sin(n*91.7)*4375.5);}
+float H(vec2 p){float k=t*.2;p.x+=.2*sin(p.y*1.5+k*1.7)+.07*sin(p.y*3.4-k*1.3+1.);p.y+=.16*sin(p.x*2.1-k)+.05*sin(p.x*5.+k);float a=p.x*7.2+p.y*2.1;return .62*sin(a+k*1.4)+.24*sin(a*1.93+1.7*sin(p.y*1.8+k)+.6)+.09*sin(a*3.7-p.y*2.6+k*1.5);}
+void main(){vec2 u=(gl_FragCoord.xy-R*.5)/max(R.x,R.y*.5625);u=u/z+o;float e=.004,c0=H(u);vec2 d=vec2(H(u+vec2(e,0.))-c0,H(u+vec2(0.,e))-c0)/e;vec3 n=normalize(vec3(-d*.17,1.));
+vec3 A=normalize(vec3(-.62,.42,.66)),B=normalize(vec3(.85,.1,.42));float a=max(dot(n,A),0.),b=max(dot(n,B),0.);
+vec3 ir=.5+.5*cos(6.2832*(vec3(0.,.33,.67)+c0*.55+u.y*.7+t*.05));vec3 m=mix(M,M*(.55+ir*.95),I),sp=mix(S,S*(.6+ir*.7),I);
+vec3 c=mix(m*.02+vec3(.004),m*.4,smoothstep(.1,.86,a));c=mix(c,m,smoothstep(.7,.99,a)*.85);c+=sp*pow(a,26.)*.42;c+=m*.44*pow(b,3.)*.75;c+=sp*pow(b,40.)*.2;
+c=mix(c,c*c*1.7,K);c*=mix(.42,1.08,smoothstep(-1.,.75,c0));vec2 q=(gl_FragCoord.xy-R*.5)/R;c*=1.-.42*dot(q,q)*1.6;
+c+=(h(dot(gl_FragCoord.xy,vec2(.129,.782))+t)-.5)*.02;gl_FragColor=vec4(pow(max(c,0.),vec3(.92)),1.);}`,mk=function(k,s){var x=g.createShader(k);g.shaderSource(x,s);g.compileShader(x);return x},p=g.createProgram();
+g.attachShader(p,mk(g.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));g.attachShader(p,mk(g.FRAGMENT_SHADER,FS));g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))return;g.useProgram(p);
+g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);var a=g.getAttribLocation(p,'p');g.enableVertexAttribArray(a);g.vertexAttribPointer(a,2,g.FLOAT,false,0,0);
+var U=function(n){return g.getUniformLocation(p,n)};g.uniform3f(U('M'),0,.74,.27);g.uniform3f(U('S'),.35,1,.55);g.uniform1f(U('I'),0);g.uniform1f(U('K'),0);g.uniform1f(U('z'),1.05);g.uniform2f(U('o'),0,0);
+var ut=U('t'),ur=U('R'),on=false,last=0;function size(){var k=Math.min(.6,760/Math.max(c.clientWidth,c.clientHeight));c.width=Math.max(1,c.clientWidth*k);c.height=Math.max(1,c.clientHeight*k);g.viewport(0,0,c.width,c.height);g.uniform2f(ur,c.width,c.height)}
+function draw(n){if(!on)return;requestAnimationFrame(draw);if(n-last<33)return;last=n;g.uniform1f(ut,n/1000*1.4+3);g.drawArrays(g.TRIANGLES,0,3);c.classList.add('on')}
+size();addEventListener('resize',size);new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!on){on=true;requestAnimationFrame(draw)}else if(!v)on=false}).observe(c)})()</script></body></html>
