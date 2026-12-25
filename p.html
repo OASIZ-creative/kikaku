@@ -4,5 +4,6 @@
 p{font-family:-apple-system,"Hiragino Sans",sans-serif;padding:40px 24px;color:#6b6b68}</style></head>
 <body><iframe id="f" title="企画の提出ページ"></iframe>
 <script>var t=(location.hash||'').slice(1),f=document.getElementById('f');
-if(/^[0-9a-f]{20,}$/.test(t)) f.src='https://script.google.com/macros/s/AKfycbzjmRHAKpYxtKB3MxmqQidIfzy-u6z-PP_cb8L3PR55qKr94Ywc95hfQ0_O43bbRgjarw/exec?t='+t;
+var r=/-r$/.test(t);t=t.replace(/-r$/,'');  // 末尾が -r のリンクは、登録だけの画面
+if(/^[0-9a-f]{20,}$/.test(t)) f.src='https://script.google.com/macros/s/AKfycbzjmRHAKpYxtKB3MxmqQidIfzy-u6z-PP_cb8L3PR55qKr94Ywc95hfQ0_O43bbRgjarw/exec?t='+t+(r?'&r=1':'');
 else{f.remove();document.body.innerHTML='<p>このリンクは使えません。リンクが正しいか確かめるか、LINEでお問い合わせください。</p>';}</script></body></html>
